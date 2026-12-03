@@ -6,6 +6,10 @@ export const Headers = styled.div`
     display: flex;
     flex-direction: column;
     margin-bottom: 50px;
+
+    @media (max-width: 600px) {
+        margin-bottom: 24px;
+    }
 `;
 
 export const Body = styled.div`
@@ -13,6 +17,11 @@ export const Body = styled.div`
     align-items: center;
     justify-content: space-evenly;
     gap: 20px;
+
+    @media (max-width: 600px) {
+        flex-direction: column;
+        padding: 0 16px;
+    }
 `;
 
 export const ButtonsMenu = styled.div`
@@ -21,6 +30,12 @@ export const ButtonsMenu = styled.div`
     justify-content: center;
     gap: 50px;
     margin: 50px 400px 50px 500px;
+
+    @media (max-width: 600px) {
+        margin: 0;
+        gap: 16px;
+        width: 100%;
+    }
 `;
 
 export const ConteinerHeaders = styled.div`
@@ -28,24 +43,35 @@ export const ConteinerHeaders = styled.div`
     flex-direction: row;
     width: 100%;
     justify-content: center;
+
+    @media (max-width: 600px) {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        padding: 20px 16px 0;
+    }
 `;
 
 export const Temas = styled.div`
-    background: ${({ theme }) => theme.temaMenuBg};
+    background: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
     width: 100px;
     height: 50px;
     margin: 50px;
     border: none;
     border-radius: 9.9px;
-    border-color: ${({ theme }) => theme.temaMenuBorder};
+    border-color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.black : theme.white};
     display: flex;
     justify-content: center;
     align-items: center;
+
+    @media (max-width: 600px) {
+        margin: 0;
+    }
 `;
 
 export const ButtonDark = styled.button`
-    background: ${({ theme }) => theme.temaButtonBg};
-    color: ${({ theme }) => theme.temaButtonText};
+    background: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
+    color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.black : theme.white};
     padding: 8px 16px;
     width: 50%;
     height: 100%;
@@ -56,14 +82,14 @@ export const ButtonDark = styled.button`
     cursor: pointer;
 
     &:hover {
-        background: ${({ theme }) => theme.temaButtonHoverBg};
-        color: ${({ theme }) => theme.temaButtonHoverText};
+        background: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.black : theme.white};
+        color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
     }
 `;
 
 export const ButtonClear = styled.button`
-    background: ${({ theme }) => theme.temaButtonBg};
-    color: ${({ theme }) => theme.temaButtonText};
+    background: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
+    color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.black : theme.white};
     padding: 8px 16px;
     width: 50%;
     height: 100%;
@@ -74,8 +100,8 @@ export const ButtonClear = styled.button`
     cursor: pointer;
 
     &:hover {
-        background: ${({ theme }) => theme.temaButtonHoverBg};
-        color: ${({ theme }) => theme.temaButtonHoverText};
+        background: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.black : theme.white};
+        color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
     }
 `;
 
@@ -86,27 +112,37 @@ export const Caixa = styled.div`
     align-items: center;
     width: 700px;
     height: 500px;
-    border: 1px solid ${({ theme }) => theme.borderMain};
+    border: 1px solid ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
     border-radius: 15px;
     padding: 20px;
+
+    @media (max-width: 600px) {
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+        padding: 16px;
+    }
 `;
 
 export const Information = styled.textarea`
     width: 550px;
     height: 300px;
-    border: 1px solid ${({ theme }) => theme.borderMain};
-    background: ${({ theme }) => theme.inputBg};
-    color: ${({ theme }) => theme.textMain};
-    border-radius: 5px;
+    border: 1px solid ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
     padding: 10px;
     margin: 20px;
     resize: none;
     font-family: inherit;
+
+    @media (max-width: 600px) {
+        width: 100%;
+        height: 200px;
+        margin: 12px 0;
+    }
 `;
 
 export const ButtonCaixa = styled.button`
     background: ${({ theme }) => theme.buttonBg};
-    color: ${({ theme }) => theme.buttonText};
+    color: ${({ theme }) => theme.white};
     padding: 8px 16px;
     width: 150px;
     height: 40px;
@@ -121,7 +157,13 @@ export const ButtonCaixa = styled.button`
         transform: translateY(-3px);
         box-shadow: 1px 1px 10px 5px ${({ theme }) => theme.buttonShadow};
         border: solid 2px;
-        border-color: ${({ theme }) => theme.buttonHoverBorder};
+        border-color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
+    }
+
+    @media (max-width: 600px) {
+        width: 100%;
+        max-width: 200px;
+        margin-top: 8px;
     }
 `;
 
@@ -132,7 +174,7 @@ export const Text = styled.p`
     font-weight: 600;
     font-family: Montserrat, sans-serif;
     line-height: 1.5;
-    color: ${({ theme }) => theme.textInverted};
+    color: ${({ theme }) => theme.white};
 `;
 
 export const Alert = styled.p`

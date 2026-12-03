@@ -3,7 +3,7 @@ import styled from "styled-components";
 // Estilização do botão de conversão
 export const ButtonConvert = styled.button`
     background: ${({ theme }) => theme.buttonBg};
-    color: ${({ theme }) => theme.buttonText};
+    color: ${({ theme }) => theme.white};
     padding: 8px 16px;
     width: 150px;
     height: 40px;
@@ -19,6 +19,11 @@ export const ButtonConvert = styled.button`
         transform: translateY(-3px);
         box-shadow: 1px 1px 10px 5px ${({ theme }) => theme.buttonShadow};
         border: solid 2px;
-        border-color: ${({ theme }) => theme.buttonHoverBorder};
+        border-color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
+    }
+
+    @media (max-width: 600px) {
+        position: static;
+        width: 130px;
     }
 `

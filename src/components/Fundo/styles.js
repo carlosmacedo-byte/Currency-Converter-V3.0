@@ -13,4 +13,11 @@ export const FundoContainer = styled.div`
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+
+  @media (max-width: 600px) {
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    padding-bottom: 32px;
+  }
 `;

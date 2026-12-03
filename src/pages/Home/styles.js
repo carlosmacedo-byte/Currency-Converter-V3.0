@@ -16,6 +16,12 @@ export const Body = styled.div`
     align-items: center;
     justify-content: space-evenly;
     gap: 20px;
+
+    @media (max-width: 600px) {
+        flex-direction: column;
+        padding: 24px 16px 0;
+        gap: 24px;
+    }
 `;
 
 export const ButtonsMenu = styled.div`
@@ -24,11 +30,17 @@ export const ButtonsMenu = styled.div`
     justify-content: center;
     gap: 50px;
     margin: 40px 400px 0px 500px;
+
+    @media (max-width: 600px) {
+        margin: 0;
+        gap: 16px;
+        width: 100%;
+    }
 `;
 
 export const Text = styled.div`
     background: ${({ theme }) => theme.backgroundGradient};
-    border: solid 1px ${({ theme }) => theme.borderMain};
+    border: solid 1px ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
     border-radius: 16px;
     width: 600px;
     height: 670px;
@@ -39,7 +51,7 @@ export const Text = styled.div`
     &:hover {
         transform: translateY(-6px);
         box-shadow: 1px 1px 10px 5px ${({ theme }) => theme.buttonShadow};
-        border: solid 1px ${({ theme }) => theme.borderMain};
+        border: solid 1px ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
     }
 
     h1 {
@@ -47,13 +59,29 @@ export const Text = styled.div`
         font-weight: 900;
         margin-bottom: 20px;
         text-align: center;
-        color: ${({ theme }) => theme.textMain};
+        color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
     }
 
     p {
         font-size: 18px;
         font-weight: 500;
-        color: ${({ theme }) => theme.textMain};
+        color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
+    }
+
+    @media (max-width: 600px) {
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+        position: static;
+
+        h1 {
+            font-size: 32px;
+        }
+
+        p {
+            font-size: 15px;
+            line-height: 1.5;
+        }
     }
 `;
 
@@ -62,7 +90,7 @@ export const CardMoney = styled.div`
     width: 355px;
     border-radius: 16px;
     padding: 16px;
-    border: 1px solid ${({ theme }) => theme.borderMain};
+    border: 1px solid ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
     position: relative;
     bottom: 30px;
 
@@ -90,8 +118,8 @@ export const CardMoney = styled.div`
 
     button {
         width: 100%;
-        background-color: ${({ theme }) => theme.temaButtonBg};
-        color: ${({ theme }) => theme.temaButtonText};
+        background-color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
+        color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.black : theme.white};
         padding: 8px 0;
         border: none;
         border-radius: 50px;
@@ -109,7 +137,7 @@ export const CardMoney = styled.div`
         display: flex;
         flex-direction: column;
         align-items: center;
-        border: 1px solid ${({ theme }) => theme.borderMain};
+        border: 1px solid ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
         border-radius: 50px;
         padding: 16px;
         gap: 8px;
@@ -123,6 +151,12 @@ export const CardMoney = styled.div`
         display: flex;
         flex-direction: column;
         align-items: center;
+    }
+
+    @media (max-width: 600px) {
+        width: 100%;
+        max-width: 420px;
+        position: static;
     }
 `;
 
@@ -136,7 +170,7 @@ export const NameCurrency = styled.p`
 export const ValueCurrency = styled.p`
     font-size: 16px;
     font-weight: 600;
-    color: ${({ theme }) => theme.textMain};
+    color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
 `;
 
 export const CardCripto = styled.div`
@@ -144,7 +178,7 @@ export const CardCripto = styled.div`
     width: 355px;
     border-radius: 16px;
     padding: 16px;
-    border: 1px solid ${({ theme }) => theme.borderMain};
+    border: 1px solid ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
     position: relative;
     bottom: 30px;
 
@@ -172,8 +206,8 @@ export const CardCripto = styled.div`
 
     button {
         width: 100%;
-        background-color: ${({ theme }) => theme.temaButtonBg};
-        color: ${({ theme }) => theme.temaButtonText};
+        background-color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
+        color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.black : theme.white};
         padding: 8px 0;
         border: none;
         border-radius: 50px;
@@ -191,7 +225,7 @@ export const CardCripto = styled.div`
         display: flex;
         flex-direction: column;
         align-items: center;
-        border: 1px solid ${({ theme }) => theme.borderMain};
+        border: 1px solid ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
         border-radius: 50px;
         padding: 16px;
         gap: 8px;
@@ -206,21 +240,32 @@ export const CardCripto = styled.div`
         flex-direction: column;
         align-items: center;
     }
+
+    @media (max-width: 600px) {
+        width: 100%;
+        max-width: 420px;
+        position: static;
+    }
 `;
 
 export const Temas = styled.div`
-    background: ${({ theme }) => theme.temaMenuBg};
+    background: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
     width: 100px;
     height: 50px;
     margin: 50px;
     border: none;
     border-radius: 9.9px;
-    border-color: ${({ theme }) => theme.temaMenuBorder};
+    border-color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.black : theme.white};
     display: flex;
     justify-content: center;
     align-items: center;
     position: relative;
     bottom: 18px;
+
+    @media (max-width: 600px) {
+        margin: 0;
+        position: static;
+    }
 `;
 
 export const ConteinerHeaders = styled.div`
@@ -228,11 +273,18 @@ export const ConteinerHeaders = styled.div`
     flex-direction: row;
     width: 100%;
     justify-content: center;
+
+    @media (max-width: 600px) {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        padding: 20px 16px 0;
+    }
 `;
 
 export const ButtonDark = styled.button`
-    background: ${({ theme }) => theme.temaButtonBg};
-    color: ${({ theme }) => theme.temaButtonText};
+    background: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
+    color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.black : theme.white};
     padding: 8px 16px;
     width: 50%;
     height: 100%;
@@ -244,14 +296,14 @@ export const ButtonDark = styled.button`
     
 
     &:hover {
-        background: ${({ theme }) => theme.temaButtonHoverBg};
-        color: ${({ theme }) => theme.temaButtonHoverText};
+        background: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.black : theme.white};
+        color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
     }
 `;
 
 export const ButtonClear = styled.button`
-    background: ${({ theme }) => theme.temaButtonBg};
-    color: ${({ theme }) => theme.temaButtonText};
+    background: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
+    color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.black : theme.white};
     padding: 8px 16px;
     width: 50%;
     height: 100%;
@@ -263,7 +315,7 @@ export const ButtonClear = styled.button`
     
 
     &:hover {
-        background: ${({ theme }) => theme.temaButtonHoverBg};
-        color: ${({ theme }) => theme.temaButtonHoverText};
+        background: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.black : theme.white};
+        color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
     }
 `;

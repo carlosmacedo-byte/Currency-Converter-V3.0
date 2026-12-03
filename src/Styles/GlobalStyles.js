@@ -13,6 +13,11 @@ export const GlobalStyles = createGlobalStyle`
     width: 100%;
     min-height: 100vh;
     overflow: hidden; /* Remove qualquer possibilidade de barra de rolagem */
+
+    @media (max-width: 600px) {
+      overflow-x: hidden;
+      overflow-y: visible;
+    }
   }
 
 `
