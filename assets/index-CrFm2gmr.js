@@ -69,7 +69,13 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 
     @media (max-width: 600px) {
         position: static;
-        width: 130px;
+        flex: 1;
+        width: auto;
+        min-width: 0;
+        height: 40px;
+        padding: 8px 10px;
+        font-size: 14px;
+        white-space: nowrap;
     }
 `;function Qa({children:e,...t}){return(0,z.jsx)(Za,{...t,children:e})}var $a=F.button`
     background: ${({theme:e})=>e.buttonBg};
@@ -94,7 +100,13 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 
     @media (max-width: 600px) {
         position: static;
-        width: 130px;
+        flex: 1;
+        width: auto;
+        min-width: 0;
+        height: 40px;
+        padding: 8px 10px;
+        font-size: 14px;
+        white-space: nowrap;
     }
 `;function eo({children:e,...t}){return(0,z.jsx)($a,{...t,children:e})}var to=`/Currency-Converter-V3.0/assets/setasifrao-ChnXgxg6.png`,no=`/Currency-Converter-V3.0/assets/sifraotwo-BWFAjIGE.png`,ro=F.img.attrs(({theme:e})=>({src:e.backgroundMain===`#121212`?no:to,alt:`Indicador de conversão`}))`
   width: 60px;
@@ -124,8 +136,10 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 
     @media (max-width: 600px) {
         margin: 0;
-        gap: 16px;
-        width: 100%;
+        gap: 8px;
+        width: auto;
+        flex: 1;
+        justify-content: flex-start;
     }
 `,co=F.div`
     background: ${({theme:e})=>e.backgroundGradient};
@@ -194,13 +208,44 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 
     select, input {
         width: 100%;
-        padding: 8px 3.2px;
+        height: 36px;
+        padding: 8px 6px;
         margin-bottom: 8px;
         font-size: 12px;
         font-weight: 500;
+        line-height: 1.2;
         border-radius: 3.2px;
         border: 1px solid ${({theme:e})=>e.borderSecondary};
+        background-color: ${({theme:e})=>e.white};
+        color: ${({theme:e})=>e.black};
         cursor: pointer;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+    }
+
+    select {
+        padding: 8px 28px 8px 6px;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23000000' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 8px center;
+        background-size: 12px;
+    }
+
+    select::-ms-expand {
+        display: none;
+    }
+
+    select::picker-icon {
+        display: none;
+    }
+
+    select option {
+        background-color: ${({theme:e})=>e.white};
+        color: ${({theme:e})=>e.black};
     }
 
     button {
@@ -276,13 +321,44 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 
     select, input {
         width: 100%;
-        padding: 8px 3.2px;
+        height: 36px;
+        padding: 8px 6px;
         margin-bottom: 8px;
         font-size: 12px;
         font-weight: 500;
+        line-height: 1.2;
         border-radius: 3.2px;
         border: 1px solid ${({theme:e})=>e.borderSecondary};
+        background-color: ${({theme:e})=>e.white};
+        color: ${({theme:e})=>e.black};
         cursor: pointer;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+    }
+
+    select {
+        padding: 8px 28px 8px 6px;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23000000' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 8px center;
+        background-size: 12px;
+    }
+
+    select::-ms-expand {
+        display: none;
+    }
+
+    select::picker-icon {
+        display: none;
+    }
+
+    select option {
+        background-color: ${({theme:e})=>e.white};
+        color: ${({theme:e})=>e.black};
     }
 
     button {
@@ -344,6 +420,9 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
     @media (max-width: 600px) {
         margin: 0;
         position: static;
+        width: 84px;
+        height: 40px;
+        flex-shrink: 0;
     }
 `,ho=F.div`
     display: flex;
@@ -352,10 +431,13 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
     justify-content: center;
 
     @media (max-width: 600px) {
-        flex-direction: column;
+        flex-direction: row;
         align-items: center;
-        gap: 16px;
+        justify-content: space-between;
+        gap: 10px;
         padding: 20px 16px 0;
+        max-width: 452px;
+        margin: 0 auto;
     }
 `,go=F.button`
     background: ${({theme:e})=>e.backgroundMain===`#121212`?e.white:e.black};
@@ -374,6 +456,14 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
         background: ${({theme:e})=>e.backgroundMain===`#121212`?e.black:e.white};
         color: ${({theme:e})=>e.backgroundMain===`#121212`?e.white:e.black};
     }
+
+    @media (max-width: 600px) {
+        padding: 0;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
 `,_o=F.button`
     background: ${({theme:e})=>e.backgroundMain===`#121212`?e.white:e.black};
     color: ${({theme:e})=>e.backgroundMain===`#121212`?e.black:e.white};
@@ -391,6 +481,14 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
         background: ${({theme:e})=>e.backgroundMain===`#121212`?e.black:e.white};
         color: ${({theme:e})=>e.backgroundMain===`#121212`?e.white:e.black};
     }
+
+    @media (max-width: 600px) {
+        padding: 0;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
 `,vo=`/Currency-Converter-V3.0/assets/moedadolar-AQ_-pAlW.png`,yo=`/Currency-Converter-V3.0/assets/moedareal-CadwJqJm.png`,bo=`/Currency-Converter-V3.0/assets/moedaeuro-BszrRvCo.png`,xo=`/Currency-Converter-V3.0/assets/moedalibra-DrJPnfyP.png`,So=`/Currency-Converter-V3.0/assets/moedayuan-DyPJXEsB.png`,Co=`/Currency-Converter-V3.0/assets/moedaiene-CtbSrT26.png`,wo=`/Currency-Converter-V3.0/assets/moedapeso-CXquO6uK.png`,To=`/Currency-Converter-V3.0/assets/moedarublo-CNZg2RyE.png`,Eo=`/Currency-Converter-V3.0/assets/moedabitcoin-CRMN273h.png`,Do=`/Currency-Converter-V3.0/assets/moedaether-BgKJw4k2.png`,Oo=`/Currency-Converter-V3.0/assets/moedadogecoin-C5NcyXyS.png`,ko=`/Currency-Converter-V3.0/assets/moedalitecoin-DEhKd8n8.png`,Ao=`/Currency-Converter-V3.0/assets/moedaxrp-Ydl20Vuw.png`,jo=`/Currency-Converter-V3.0/assets/moedasolana-V06tSxNE.png`,Mo=`/Currency-Converter-V3.0/assets/moedabinance-brvo_8cT.png`,No={real:{locale:`pt-BR`,currency:`BRL`},dolar:{locale:`en-US`,currency:`USD`},euro:{locale:`de-DE`,currency:`EUR`},libra:{locale:`en-GB`,currency:`GBP`},yuan:{locale:`zh-CN`,currency:`CNY`},iene:{locale:`ja-JP`,currency:`JPY`},peso:{locale:`es-AR`,currency:`ARS`},rublo:{locale:`ru-RU`,currency:`RUB`},bitcoin:{locale:`en-US`,currency:`BTC`},ether:{locale:`en-US`,currency:`ETH`},dogecoin:{locale:`en-US`,currency:`DOG`},litecoin:{locale:`en-US`,currency:`LTC`},xrp:{locale:`en-US`,currency:`XRP`},solana:{locale:`en-US`,currency:`SOL`},binancecoin:{locale:`en-US`,currency:`BNB`}},Po=(e,t)=>{let n=parseFloat(e)||0,r=No[t];return r?new Intl.NumberFormat(r.locale,{style:`currency`,currency:r.currency}).format(n):n},Fo=(e,t,n)=>{let r=parseFloat(e);return isNaN(r)||r<=0?{error:`Número inválido`}:isNaN(t)||t===0||isNaN(n)||n===0?{error:`Indisponível na API`}:{result:r*t/n}},Io={real:{src:yo,name:`Real`},dolar:{src:vo,name:`Dólar`},euro:{src:bo,name:`Euro`},libra:{src:xo,name:`Libra`},yuan:{src:So,name:`Yuan`},iene:{src:Co,name:`Iene`},peso:{src:wo,name:`Peso`},rublo:{src:To,name:`Rublo`},bitcoin:{src:Eo,name:`Bitcoin`},ether:{src:Do,name:`Ethereum`},dogecoin:{src:Oo,name:`Dogecoin`},litecoin:{src:ko,name:`Litecoin`},xrp:{src:Ao,name:`XRP`},solana:{src:jo,name:`Solana`},binancecoin:{src:Mo,name:`Binance`}};function Lo({setDarkTheme:e,setClearTheme:t}){let n=Ti(),[r,i]=(0,M.useState)(`real`),[a,o]=(0,M.useState)(`dolar`),[s,c]=(0,M.useState)(``),[l,u]=(0,M.useState)(!1),[d,f]=(0,M.useState)(0),[p,m]=(0,M.useState)(`bitcoin`),[h,g]=(0,M.useState)(`ether`),[_,v]=(0,M.useState)(``),[y,b]=(0,M.useState)(!1),[x,S]=(0,M.useState)(0),[C,ee]=(0,M.useState)(null);(0,M.useEffect)(()=>{(async()=>{try{let e=await(await fetch(`https://economia.awesomeapi.com.br/last/USD-BRL,EUR-BRL,GBP-BRL,CNY-BRL,JPY-BRL,ARS-BRL,RUB-BRL,BTC-BRL,ETH-BRL,DOGE-BRL,LTC-BRL,USDT-BRL,XRP-BRL,SOL-BRL,BNB-BRL`)).json();ee(e),console.log(`Sucesso: Cotações unificadas carregadas no sistema!`,e)}catch(e){console.error(`Erro na comunicação com a API:`,e)}})()},[]);let w=Io[r]?.src,te=Io[r]?.name,T=Io[a]?.src,ne=Io[a]?.name,re=Io[p]?.src,ie=Io[p]?.name,ae=Io[h]?.src,oe=Io[h]?.name;return(0,z.jsx)(Xa,{children:(0,z.jsxs)(ao,{children:[(0,z.jsxs)(ho,{children:[(0,z.jsxs)(so,{children:[(0,z.jsx)(Qa,{type:`button`,onClick:()=>n(`/`),children:`Converter`}),(0,z.jsx)(eo,{type:`button`,onClick:()=>n(`/feedback`),children:`Feedback`})]}),(0,z.jsxs)(mo,{children:[(0,z.jsx)(go,{type:`button`,onClick:e,children:`☾`}),(0,z.jsx)(_o,{type:`button`,onClick:t,children:`☀`})]})]}),(0,z.jsxs)(oo,{children:[(0,z.jsxs)(co,{children:[(0,z.jsx)(`h1`,{children:`Currency Converter`}),(0,z.jsxs)(`p`,{children:[`Olá, você que está aqui, seja bem vindo ao `,(0,z.jsx)(`b`,{children:`Currency Converter`}),`, um conversor cambial que traz os preços atuais de cada respectiva moeda selecionada nos campos da sua direita.`,(0,z.jsx)(`br`,{}),(0,z.jsx)(`br`,{}),`O objetivo deste projeto é facilitar a leitura estratégica de valores cambiais através de alguns cliques e observação.`,(0,z.jsx)(`br`,{}),(0,z.jsx)(`br`,{}),`Este é um projeto ambicioso e de constante evolução, por isso estamos nos esforçando para que ele cresça, trabalhando para que mais moedas sejam selecionadas e a diversidade desse projeto fique ainda maior.`,(0,z.jsx)(`br`,{}),(0,z.jsx)(`br`,{}),`Até então contamos com as moedas e as criptomoedas mundiais mais importantes, porém sabemos que existem cerca 180 moedas oficiais reconhecidas pela `,(0,z.jsx)(`b`,{children:`Organização das Nações Unidas (ONU)`}),` em circulação no mundo e vamos trabalhar para que as melhores se enquadrem aqui.`,(0,z.jsx)(`br`,{}),(0,z.jsx)(`br`,{}),`Peço que acessem a aba de FeedBack e deem um parecer sobre sua experiência nesse site e como pensam que esse projeto ainda pode evoluir. Sua opinião e ideia é muito importante para nossa evolução! Obrigado por acessar essa ferramenta que provavelmente lhe será muito útil.`,(0,z.jsx)(`br`,{}),(0,z.jsx)(`br`,{}),(0,z.jsx)(`b`,{children:`Sucesso!`})]})]}),(0,z.jsxs)(lo,{children:[(0,z.jsxs)(`label`,{children:[(0,z.jsx)(`p`,{children:`Converter de`}),(0,z.jsxs)(`select`,{value:r,onChange:e=>{i(e.target.value),f(0)},children:[(0,z.jsx)(`option`,{value:`real`,children:`R$ Real Brasileiro`}),(0,z.jsx)(`option`,{value:`dolar`,children:`US$ Dólar Americano`}),(0,z.jsx)(`option`,{value:`euro`,children:`€ Euro Europeu`}),(0,z.jsx)(`option`,{value:`libra`,children:`£ Libra Esterlina`}),(0,z.jsx)(`option`,{value:`yuan`,children:`¥ Yuan Chinês`}),(0,z.jsx)(`option`,{value:`iene`,children:`¥ Iene Japonês`}),(0,z.jsx)(`option`,{value:`peso`,children:`$ Peso Argentino`}),(0,z.jsx)(`option`,{value:`rublo`,children:`₽ Rublo Russo`})]})]}),(0,z.jsxs)(`label`,{children:[(0,z.jsx)(`p`,{children:`Converter para`}),(0,z.jsxs)(`select`,{value:a,onChange:e=>{o(e.target.value),f(0)},children:[(0,z.jsx)(`option`,{value:`dolar`,children:`US$ Dólar Americano`}),(0,z.jsx)(`option`,{value:`real`,children:`R$ Real Brasileiro`}),(0,z.jsx)(`option`,{value:`euro`,children:`€ Euro Europeu`}),(0,z.jsx)(`option`,{value:`libra`,children:`£ Libra Esterlina`}),(0,z.jsx)(`option`,{value:`yuan`,children:`¥ Yuan Chinês`}),(0,z.jsx)(`option`,{value:`iene`,children:`¥ Iene Japonês`}),(0,z.jsx)(`option`,{value:`peso`,children:`$ Peso Argentino`}),(0,z.jsx)(`option`,{value:`rublo`,children:`₽ Rublo Russo`})]})]}),(0,z.jsxs)(`label`,{children:[(0,z.jsx)(`p`,{children:`Valor`}),(0,z.jsx)(`input`,{type:`number`,step:`0.01`,placeholder:`R$ 0,00`,value:s,onChange:e=>c(e.target.value)})]}),(0,z.jsx)(`button`,{onClick:()=>{if(!C)return;let e={real:1,dolar:parseFloat(C.USDBRL?.high),euro:parseFloat(C.EURBRL?.high),libra:parseFloat(C.GBPBRL?.high),yuan:parseFloat(C.CNYBRL?.high),iene:parseFloat(C.JPYBRL?.high),peso:parseFloat(C.ARSBRL?.high),rublo:parseFloat(C.RUBBRL?.high)},t=e[r],n=e[a],i=Fo(s,t,n);if(i.error){f(i.error),u(!0);return}u(!1),f(i.result)},children:`Converter`}),(0,z.jsxs)(`section`,{children:[(0,z.jsxs)(`div`,{children:[(0,z.jsx)(`img`,{src:w,alt:`Câmbio Brasileiro`}),(0,z.jsx)(uo,{children:te}),(0,z.jsx)(fo,{$error:l,children:l?d:Po(s,r)})]}),(0,z.jsx)(io,{}),(0,z.jsxs)(`div`,{children:[(0,z.jsx)(`img`,{src:T,alt:`Câmbio Estrangeiro`}),(0,z.jsx)(uo,{children:ne}),(0,z.jsx)(fo,{$error:l,children:l?d:Po(d,a)})]})]})]}),(0,z.jsxs)(po,{children:[(0,z.jsxs)(`label`,{children:[(0,z.jsx)(`p`,{children:`Converter de`}),(0,z.jsxs)(`select`,{value:p,onChange:e=>{m(e.target.value),S(0)},children:[(0,z.jsx)(`option`,{value:`bitcoin`,children:`₿ Bitcoin`}),(0,z.jsx)(`option`,{value:`ether`,children:`Ξ Ether`}),(0,z.jsx)(`option`,{value:`dogecoin`,children:`Ð Dogecoin`}),(0,z.jsx)(`option`,{value:`litecoin`,children:`Ł Litecoin`}),(0,z.jsx)(`option`,{value:`xrp`,children:`✕ XRP`}),(0,z.jsx)(`option`,{value:`solana`,children:`◎ Solana`}),(0,z.jsx)(`option`,{value:`binancecoin`,children:`◆ Binance Coin`})]})]}),(0,z.jsxs)(`label`,{children:[(0,z.jsx)(`p`,{children:`Converter para`}),(0,z.jsxs)(`select`,{value:h,onChange:e=>{g(e.target.value),S(0)},children:[(0,z.jsx)(`option`,{value:`ether`,children:`Ξ Ether`}),(0,z.jsx)(`option`,{value:`bitcoin`,children:`₿ Bitcoin`}),(0,z.jsx)(`option`,{value:`dogecoin`,children:`Ð Dogecoin`}),(0,z.jsx)(`option`,{value:`litecoin`,children:`Ł Litecoin`}),(0,z.jsx)(`option`,{value:`xrp`,children:`✕ XRP`}),(0,z.jsx)(`option`,{value:`solana`,children:`◎ Solana`}),(0,z.jsx)(`option`,{value:`binancecoin`,children:`◆ Binance Coin`})]})]}),(0,z.jsxs)(`label`,{children:[(0,z.jsx)(`p`,{children:`Valor`}),(0,z.jsx)(`input`,{type:`number`,step:`0.01`,placeholder:`₿ 0,00`,value:_,onChange:e=>v(e.target.value)})]}),(0,z.jsx)(`button`,{onClick:()=>{if(!C)return;let e={bitcoin:parseFloat(C.BTCBRL?.high),ether:parseFloat(C.ETHBRL?.high),dogecoin:parseFloat(C.DOGEBRL?.high),litecoin:parseFloat(C.LTCBRL?.high),xrp:parseFloat(C.XRPBRL?.high),solana:parseFloat(C.SOLBRL?.high),binancecoin:parseFloat(C.BNBBRL?.high)},t=e[p],n=e[h],r=Fo(_,t,n);if(r.error){S(r.error),b(!0);return}b(!1),S(r.result)},children:`Converter`}),(0,z.jsxs)(`section`,{children:[(0,z.jsxs)(`div`,{children:[(0,z.jsx)(`img`,{src:re,alt:`Câmbio Bitcoin`}),(0,z.jsx)(uo,{children:ie}),(0,z.jsx)(fo,{$error:y,children:y?x:Po(_,p)})]}),(0,z.jsx)(io,{}),(0,z.jsxs)(`div`,{children:[(0,z.jsx)(`img`,{src:ae,alt:`Câmbio Estrangeiro`}),(0,z.jsx)(uo,{children:oe}),(0,z.jsx)(fo,{$error:y,children:y?x:Po(x,h)})]})]})]})]})]})})}var Ro=F.div`
     display: flex;
     flex-direction: column;
@@ -407,7 +505,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 
     @media (max-width: 600px) {
         flex-direction: column;
-        padding: 0 16px;
+        padding: 24px 16px 0;
     }
 `,Bo=F.div`
     display: flex;
@@ -418,8 +516,10 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 
     @media (max-width: 600px) {
         margin: 0;
-        gap: 16px;
-        width: 100%;
+        gap: 8px;
+        width: auto;
+        flex: 1;
+        justify-content: flex-start;
     }
 `,Vo=F.div`
     display: flex;
@@ -428,10 +528,13 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
     justify-content: center;
 
     @media (max-width: 600px) {
-        flex-direction: column;
+        flex-direction: row;
         align-items: center;
-        gap: 16px;
+        justify-content: space-between;
+        gap: 10px;
         padding: 20px 16px 0;
+        max-width: 452px;
+        margin: 0 auto;
     }
 `,Ho=F.div`
     background: ${({theme:e})=>e.backgroundMain===`#121212`?e.white:e.black};
@@ -447,6 +550,9 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 
     @media (max-width: 600px) {
         margin: 0;
+        width: 84px;
+        height: 40px;
+        flex-shrink: 0;
     }
 `,Uo=F.button`
     background: ${({theme:e})=>e.backgroundMain===`#121212`?e.white:e.black};
@@ -464,6 +570,14 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
         background: ${({theme:e})=>e.backgroundMain===`#121212`?e.black:e.white};
         color: ${({theme:e})=>e.backgroundMain===`#121212`?e.white:e.black};
     }
+
+    @media (max-width: 600px) {
+        padding: 0;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
 `,B=F.button`
     background: ${({theme:e})=>e.backgroundMain===`#121212`?e.white:e.black};
     color: ${({theme:e})=>e.backgroundMain===`#121212`?e.black:e.white};
@@ -479,6 +593,14 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
     &:hover {
         background: ${({theme:e})=>e.backgroundMain===`#121212`?e.black:e.white};
         color: ${({theme:e})=>e.backgroundMain===`#121212`?e.white:e.black};
+    }
+
+    @media (max-width: 600px) {
+        padding: 0;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
     }
 `,V=F.div`
     background: ${({theme:e})=>e.caixaBackground};
