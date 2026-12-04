@@ -33,8 +33,10 @@ export const ButtonsMenu = styled.div`
 
     @media (max-width: 600px) {
         margin: 0;
-        gap: 16px;
-        width: 100%;
+        gap: 8px;
+        width: auto;
+        flex: 1;
+        justify-content: flex-start;
     }
 `;
 
@@ -107,13 +109,44 @@ export const CardMoney = styled.div`
 
     select, input {
         width: 100%;
-        padding: 8px 3.2px;
+        height: 36px;
+        padding: 8px 6px;
         margin-bottom: 8px;
         font-size: 12px;
         font-weight: 500;
+        line-height: 1.2;
         border-radius: 3.2px;
         border: 1px solid ${({ theme }) => theme.borderSecondary};
+        background-color: ${({ theme }) => theme.white};
+        color: ${({ theme }) => theme.black};
         cursor: pointer;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+    }
+
+    select {
+        padding: 8px 28px 8px 6px;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23000000' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 8px center;
+        background-size: 12px;
+    }
+
+    select::-ms-expand {
+        display: none;
+    }
+
+    select::picker-icon {
+        display: none;
+    }
+
+    select option {
+        background-color: ${({ theme }) => theme.white};
+        color: ${({ theme }) => theme.black};
     }
 
     button {
@@ -195,13 +228,44 @@ export const CardCripto = styled.div`
 
     select, input {
         width: 100%;
-        padding: 8px 3.2px;
+        height: 36px;
+        padding: 8px 6px;
         margin-bottom: 8px;
         font-size: 12px;
         font-weight: 500;
+        line-height: 1.2;
         border-radius: 3.2px;
         border: 1px solid ${({ theme }) => theme.borderSecondary};
+        background-color: ${({ theme }) => theme.white};
+        color: ${({ theme }) => theme.black};
         cursor: pointer;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+    }
+
+    select {
+        padding: 8px 28px 8px 6px;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23000000' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 8px center;
+        background-size: 12px;
+    }
+
+    select::-ms-expand {
+        display: none;
+    }
+
+    select::picker-icon {
+        display: none;
+    }
+
+    select option {
+        background-color: ${({ theme }) => theme.white};
+        color: ${({ theme }) => theme.black};
     }
 
     button {
@@ -265,6 +329,9 @@ export const Temas = styled.div`
     @media (max-width: 600px) {
         margin: 0;
         position: static;
+        width: 84px;
+        height: 40px;
+        flex-shrink: 0;
     }
 `;
 
@@ -275,10 +342,13 @@ export const ConteinerHeaders = styled.div`
     justify-content: center;
 
     @media (max-width: 600px) {
-        flex-direction: column;
+        flex-direction: row;
         align-items: center;
-        gap: 16px;
+        justify-content: space-between;
+        gap: 10px;
         padding: 20px 16px 0;
+        max-width: 452px;
+        margin: 0 auto;
     }
 `;
 
@@ -299,6 +369,14 @@ export const ButtonDark = styled.button`
         background: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.black : theme.white};
         color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
     }
+
+    @media (max-width: 600px) {
+        padding: 0;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
 `;
 
 export const ButtonClear = styled.button`
@@ -317,5 +395,13 @@ export const ButtonClear = styled.button`
     &:hover {
         background: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.black : theme.white};
         color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
+    }
+
+    @media (max-width: 600px) {
+        padding: 0;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
     }
 `;

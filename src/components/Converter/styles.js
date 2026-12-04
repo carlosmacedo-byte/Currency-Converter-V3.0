@@ -24,6 +24,12 @@ export const ButtonConvert = styled.button`
 
     @media (max-width: 600px) {
         position: static;
-        width: 130px;
+        flex: 1;
+        width: auto;
+        min-width: 0;
+        height: 40px;
+        padding: 8px 10px;
+        font-size: 14px;
+        white-space: nowrap;
     }
 `

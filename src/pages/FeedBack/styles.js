@@ -20,7 +20,7 @@ export const Body = styled.div`
 
     @media (max-width: 600px) {
         flex-direction: column;
-        padding: 0 16px;
+        padding: 24px 16px 0;
     }
 `;
 
@@ -33,8 +33,10 @@ export const ButtonsMenu = styled.div`
 
     @media (max-width: 600px) {
         margin: 0;
-        gap: 16px;
-        width: 100%;
+        gap: 8px;
+        width: auto;
+        flex: 1;
+        justify-content: flex-start;
     }
 `;
 
@@ -45,10 +47,13 @@ export const ConteinerHeaders = styled.div`
     justify-content: center;
 
     @media (max-width: 600px) {
-        flex-direction: column;
+        flex-direction: row;
         align-items: center;
-        gap: 16px;
+        justify-content: space-between;
+        gap: 10px;
         padding: 20px 16px 0;
+        max-width: 452px;
+        margin: 0 auto;
     }
 `;
 
@@ -66,6 +71,9 @@ export const Temas = styled.div`
 
     @media (max-width: 600px) {
         margin: 0;
+        width: 84px;
+        height: 40px;
+        flex-shrink: 0;
     }
 `;
 
@@ -85,6 +93,14 @@ export const ButtonDark = styled.button`
         background: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.black : theme.white};
         color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
     }
+
+    @media (max-width: 600px) {
+        padding: 0;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
 `;
 
 export const ButtonClear = styled.button`
@@ -102,6 +118,14 @@ export const ButtonClear = styled.button`
     &:hover {
         background: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.black : theme.white};
         color: ${({ theme }) => theme.backgroundMain === '#121212' ? theme.white : theme.black};
+    }
+
+    @media (max-width: 600px) {
+        padding: 0;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
     }
 `;
 
