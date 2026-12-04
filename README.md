@@ -51,7 +51,7 @@ Uma aplicação web moderna, dinâmica e reativa desenvolvida para conversão de
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/carlosmacedo-byte/Currency-convert.git
+   git clone https://github.com/carlosmacedo-byte/currency-convert.git
    ```
 
 2. Acesse a pasta do projeto:
