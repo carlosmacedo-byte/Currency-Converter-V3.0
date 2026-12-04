@@ -16,7 +16,7 @@ export default function AppRoutes() {
 
   return (
     <ThemeProvider theme={isDarkMode ? darkTheme : lightTheme}>
-      <BrowserRouter basename="/Currency-Converter-V3.0">
+      <BrowserRouter basename="/currency-converter">
         <Routes>
           <Route 
             path="/" 
