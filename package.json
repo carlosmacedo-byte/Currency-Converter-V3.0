@@ -3,7 +3,7 @@
   "private": true,
   "version": "3.1.1",
   "type": "module",
-  "homepage": "https://carlosmacedo-byte.github.io/Currency-Converter-V3.0",
+  "homepage": "https://carlosmacedo-byte.github.io/currency-converter",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

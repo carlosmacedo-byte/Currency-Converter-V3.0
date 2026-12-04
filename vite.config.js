@@ -5,5 +5,5 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
   // CORREÇÃO ARQUITETURAL: Aponta os assets para o subdiretório do GitHub Pages
-  base: '/Currency-Converter-V3.0/', 
+  base: '/currency-converter/', 
 })
